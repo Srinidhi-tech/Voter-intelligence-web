@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+.DS_Store
+dist/
+build/
+**/dist/
+**/build/
+.env
+*.log
+npm-debug.log*
+.venv/
+.config/gcloud/
+source /
+submission.zip
+tmp_pdf_reader/
